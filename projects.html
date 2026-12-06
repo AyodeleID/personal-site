@@ -4,194 +4,118 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projects | Ayodele Idowu</title>
-    <meta name="description" content="Research tools, data pipelines and applied machine learning projects by Ayodele Idowu, with code on GitHub." />
-    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Research tools, data pipelines and applied machine learning projects by Ayodele Idowu." />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='white'>AI</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
     <header class="site-header">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-mark">AI</span>
-                <span class="logo-text">Ayodele Idowu</span>
-            </a>
-            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-            <nav class="site-nav">
-                <a href="index.html"    class="nav-link">Home</a>
-                <a href="research.html" class="nav-link">Research</a>
-                <a href="projects.html" class="nav-link active">Projects</a>
-                <a href="news.html"     class="nav-link">News</a>
-                <a href="cv.html"       class="nav-link nav-cta">CV</a>
+        <div class="wrap header-inner">
+            <a class="wordmark" href="index.html">Ayodele Idowu</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="research.html">Research</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="news.html">News</a>
+                <a href="Ayodele_Idowu_CV.pdf">CV</a>
             </nav>
         </div>
     </header>
 
-    <main>
-
-        <section class="page-hero">
-            <div class="container">
-                <p class="section-label">Projects</p>
-                <h1 class="page-title">Projects</h1>
-                <p class="page-intro">Research tools, data pipelines and applied machine learning. Code for each project is on <a href="https://github.com/AyodeleID" target="_blank" rel="noopener">GitHub ↗</a>.</p>
-            </div>
+    <main class="wrap">
+        <section class="page-head">
+            <h1>Projects</h1>
+            <p class="lede">Research tools, data pipelines and applied machine learning. The code for each project is on <a href="https://github.com/AyodeleID" target="_blank" rel="noopener">GitHub</a>.</p>
         </section>
 
-        <section class="section">
-            <div class="container">
-                <div class="projects-grid">
-
-                    <article class="project-card featured">
-                        <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag live">Live</span>
-                                <span class="ptag">Trade &amp; Environment</span>
-                            </div>
-                            <span class="project-date">2026</span>
-                        </div>
-                        <h3>Meridian Frontier: a live dashboard on trade, environment and development</h3>
-                        <p>A research dashboard that pulls World Bank data in real time for 37 indicators and 200+ economies. It includes an indicator explorer with CSV export, a relationship plotter (OLS fit and Pearson correlation), an event study around policy years such as EUDR, CBAM and the Paris Agreement (difference-in-differences), and a structural-break finder based on a Chow-test sweep. All views are labelled as descriptive, not causal.</p>
-                        <div class="project-stack">
-                            <span>JavaScript</span><span>World Bank API</span><span>Event study</span><span>Difference-in-differences</span><span>Chow test</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://meridianfrontier.ayodeleid.com" target="_blank" rel="noopener">Open dashboard ↗</a>
-                            <a href="https://github.com/AyodeleID/MeridianFrontier" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Agriculture</span></div>
-                            <span class="project-date">Apr 2026</span>
-                        </div>
+        <section class="block" aria-label="Projects">
+            <ul class="projects">
+                <li class="project lead-project">
+                    <div class="project-top">
+                        <h3>Meridian Frontier</h3>
+                        <span class="date">2026</span>
+                    </div>
+                    <p>A live research dashboard on trade, environment, agriculture and development. It pulls World Bank data in real time for 37 indicators and 200+ economies, and adds an indicator explorer with CSV export, a relationship plotter, an event study around policy years such as EUDR, CBAM and the Paris Agreement, and a structural-break finder based on a Chow-test sweep. Every view is labelled as descriptive, not causal.</p>
+                    <p class="tools">JavaScript, World Bank API, event study, difference-in-differences, Chow test</p>
+                    <p class="links">
+                        <a href="https://meridianfrontier.ayodeleid.com" target="_blank" rel="noopener">Open the dashboard</a>
+                        <a href="https://github.com/AyodeleID/MeridianFrontier" target="_blank" rel="noopener">Code</a>
+                    </p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>Crop Yield Risk Analysis</h3>
-                        <p>A climate-aware pipeline predicting cereal yield across countries from World Bank data. Six model families compared on a time-based train, validation and test split; the selected Random Forest reaches a test R² of 0.85.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>CatBoost</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/crop-yield-risk-analysis" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Migration</span></div>
-                            <span class="project-date">Oct 2025</span>
-                        </div>
+                        <span class="date">Apr 2026</span>
+                    </div>
+                    <p>A climate-aware pipeline predicting cereal yield across countries from World Bank data. Six model families are compared on a time-based train, validation and test split; the selected Random Forest reaches a test R² of 0.85.</p>
+                    <p class="tools">Python, scikit-learn, XGBoost, CatBoost</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/crop-yield-risk-analysis" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>Global Real-Time Migration Pressure Index</h3>
-                        <p>A global index and web app predicting migration and displacement pressure at subnational level from climate, conflict and food-security data.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>Geospatial</span><span>Web app</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/rmpi-app" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Sports</span></div>
-                            <span class="project-date">Aug 2025</span>
-                        </div>
+                        <span class="date">Oct 2025</span>
+                    </div>
+                    <p>A global index and web app predicting migration and displacement pressure at subnational level from climate, conflict and food-security data.</p>
+                    <p class="tools">Python, geospatial data, web app</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/rmpi-app" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>EPL 2025/26 Season Outcome Prediction</h3>
-                        <p>Models predicting English Premier League match and season outcomes from historical performance and xG statistics, comparing classification and regression approaches.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>Classification</span><span>Regression</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/epl-forecast-2025-26" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">NLP</span></div>
-                            <span class="project-date">Jan 2025</span>
-                        </div>
+                        <span class="date">Aug 2025</span>
+                    </div>
+                    <p>Models predicting English Premier League match and season outcomes from historical performance and xG statistics, comparing classification and regression approaches.</p>
+                    <p class="tools">Python, classification, regression</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/epl-forecast-2025-26" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>Rumour Detection with Text Classification</h3>
-                        <p>An NLP pipeline classifying tweets as rumours or non-rumours on the Rumor Detection ACL 2022 dataset, using text preprocessing, feature engineering and supervised classifiers.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>NLP</span><span>scikit-learn</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/Rumor-Detection-Project" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Analytics</span><span class="ptag">Non-profit</span></div>
-                            <span class="project-date">Jun 2024</span>
-                        </div>
+                        <span class="date">Jan 2025</span>
+                    </div>
+                    <p>An NLP pipeline classifying tweets as rumours or non-rumours on the Rumor Detection ACL 2022 dataset.</p>
+                    <p class="tools">Python, NLP, scikit-learn</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/Rumor-Detection-Project" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>Donor Acquisition and Retention Analytics</h3>
-                        <p>Donor segmentation, acquisition funnels and churn-prediction models for TNI Inc. clients, which reduced churn by 40% across OXFAM, UNICEF and the Red Cross.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>R</span><span>SQL</span><span>Power BI</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/Donor-Analytics-by-Canada-FSAs-Average-Income-Level-and-Total-Payment-Analysis-" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Dashboards</span><span class="ptag">Demographics</span></div>
-                            <span class="project-date">Apr 2022</span>
-                        </div>
+                        <span class="date">Jun 2024</span>
+                    </div>
+                    <p>Donor segmentation, acquisition funnels and churn-prediction models for TNI Inc. clients, which reduced churn by 40% across OXFAM, UNICEF and the Red Cross.</p>
+                    <p class="tools">Python, R, SQL, Power BI</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/Donor-Analytics-by-Canada-FSAs-Average-Income-Level-and-Total-Payment-Analysis-" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>US Population and Migration Dashboards</h3>
-                        <p>Interactive dashboards on US population, internal and external migration and demographic change by region.</p>
-                        <div class="project-stack">
-                            <span>Power BI</span><span>Data visualisation</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/United-States-of-America-Population-and-Migration-Pattern-" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card-header">
-                            <div class="project-tags"><span class="ptag">Time series</span><span class="ptag">Health</span></div>
-                            <span class="project-date">Feb 2021</span>
-                        </div>
+                        <span class="date">Apr 2022</span>
+                    </div>
+                    <p>Interactive dashboards on US population, internal and external migration, and demographic change by region.</p>
+                    <p class="tools">Power BI</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/United-States-of-America-Population-and-Migration-Pattern-" target="_blank" rel="noopener">Code</a></p>
+                </li>
+                <li class="project">
+                    <div class="project-top">
                         <h3>Global COVID-19 Spread and Time-Series Modelling</h3>
-                        <p>Analysis of global COVID-19 case trends and mobility indicators, with time-series models for short-term projections.</p>
-                        <div class="project-stack">
-                            <span>Python</span><span>Time series</span><span>Forecasting</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/AyodeleID/Data-Analytics-of-the-Spread-and-Impact-of-COVID-19-Globally" target="_blank" rel="noopener">Code ↗</a>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
+                        <span class="date">Feb 2021</span>
+                    </div>
+                    <p>Analysis of global COVID-19 case trends and mobility indicators, with time-series models for short-term projections.</p>
+                    <p class="tools">Python, time series, forecasting</p>
+                    <p class="links"><a href="https://github.com/AyodeleID/Data-Analytics-of-the-Spread-and-Impact-of-COVID-19-Globally" target="_blank" rel="noopener">Code</a></p>
+                </li>
+            </ul>
         </section>
-
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-inner">
-            <div class="footer-brand">
-                <span class="logo-mark">AI</span>
-                <span>Ayodele Idowu</span>
-            </div>
-            <div class="footer-links-group">
-                <a href="research.html">Research</a>
-                <a href="projects.html">Projects</a>
-                <a href="news.html">News</a>
-                <a href="cv.html">CV</a>
-            </div>
-            <div class="footer-right">
-                <p>© <span class="year"></span> Ayodele Idowu. All rights reserved.</p>
-                <a href="mailto:ayodele.idowuu@gmail.com" class="btn-email">Email me</a>
-            </div>
+        <div class="wrap footer-inner">
+            <p>© <span class="year"></span> Ayodele Idowu, University of Göttingen</p>
+            <p><a href="Ayodele_Idowu_CV.pdf">Download CV (PDF)</a> <span class="sep"></span> <a href="mailto:ayodele.idowuu@gmail.com">ayodele.idowuu@gmail.com</a></p>
         </div>
     </footer>
 
