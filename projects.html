@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projects | Ayodele Idowu</title>
+    <meta name="description" content="Research tools, data pipelines and applied machine learning projects by Ayodele Idowu, with code on GitHub." />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='white'>AI</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,11 +24,10 @@
             </button>
             <nav class="site-nav">
                 <a href="index.html"    class="nav-link">Home</a>
-                <a href="about.html"   class="nav-link">About</a>
-                <a href="projects.html" class="nav-link active">Projects</a>
                 <a href="research.html" class="nav-link">Research</a>
-                <a href="news.html"    class="nav-link">News</a>
-                <a href="cv.html"      class="nav-link nav-cta">CV</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="news.html"     class="nav-link">News</a>
+                <a href="cv.html"       class="nav-link nav-cta">CV</a>
             </nav>
         </div>
     </header>
@@ -36,147 +36,137 @@
 
         <section class="page-hero">
             <div class="container">
-                <p class="section-label">Portfolio</p>
+                <p class="section-label">Projects</p>
                 <h1 class="page-title">Projects</h1>
-                <p class="page-intro">Data science and econometrics projects combining economics, statistics and modern analytics to solve real-world problems.</p>
+                <p class="page-intro">Research tools, data pipelines and applied machine learning. Code for each project is on <a href="https://github.com/AyodeleID" target="_blank" rel="noopener">GitHub ↗</a>.</p>
             </div>
         </section>
-
-        <div class="filter-bar">
-            <div class="container">
-                <div class="filter-btns">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
-                    <button class="filter-btn" data-filter="economics">Economics</button>
-                    <button class="filter-btn" data-filter="health">Health</button>
-                    <button class="filter-btn" data-filter="bi">BI &amp; Analytics</button>
-                </div>
-            </div>
-        </div>
 
         <section class="section">
             <div class="container">
                 <div class="projects-grid">
 
-                    <article class="project-card" data-category="economics bi" style="border-color:rgba(14,165,233,0.4);background:rgba(14,165,233,0.04);grid-column:1 / -1;">
+                    <article class="project-card featured">
                         <div class="project-card-header">
                             <div class="project-tags">
-                                <span class="ptag" style="background:rgba(34,197,94,0.12);border-color:rgba(34,197,94,0.3);color:var(--green);">Live Dashboard</span>
+                                <span class="ptag live">Live</span>
                                 <span class="ptag">Trade &amp; Environment</span>
-                                <span class="ptag">Econometrics</span>
                             </div>
-                            <span class="project-date">2026 · Live</span>
+                            <span class="project-date">2026</span>
                         </div>
-                        <h3>Meridian Frontier — Live Trade, Environment &amp; Development Dashboard</h3>
-                        <p>Designed, built and maintain a live economics research dashboard that pulls World Bank data in real time, client-side, across 37 indicators and 200+ economies. Focused narrowly on the intersection of trade, environment, agriculture and development, it goes beyond a data portal with four analytical tools: an indicator explorer with CSV export, a relationship plotter (OLS fit with Pearson correlation), an event study built around policy years such as EUDR, CBAM and Paris (difference-in-differences), and a structural-break finder that detects change-points via a Chow-test sup-F sweep. Every figure is fetched live from the source and the relationship views are explicitly labelled as descriptive, not causal.</p>
+                        <h3>Meridian Frontier: a live dashboard on trade, environment and development</h3>
+                        <p>A research dashboard that pulls World Bank data in real time for 37 indicators and 200+ economies. It includes an indicator explorer with CSV export, a relationship plotter (OLS fit and Pearson correlation), an event study around policy years such as EUDR, CBAM and the Paris Agreement (difference-in-differences), and a structural-break finder based on a Chow-test sweep. All views are labelled as descriptive, not causal.</p>
                         <div class="project-stack">
-                            <span>JavaScript</span><span>World Bank API</span><span>Event Study</span><span>Difference-in-Differences</span><span>Chow Test</span><span>Data Visualisation</span>
+                            <span>JavaScript</span><span>World Bank API</span><span>Event study</span><span>Difference-in-differences</span><span>Chow test</span>
                         </div>
-                        <a href="https://meridianfrontier.ayodeleid.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:1rem;font-size:0.87rem;font-weight:600;color:var(--teal);text-decoration:underline;text-decoration-color:rgba(14,165,233,0.3);">Open the live dashboard ↗</a>
+                        <div class="project-links">
+                            <a href="https://meridianfrontier.ayodeleid.com" target="_blank" rel="noopener">Open dashboard ↗</a>
+                            <a href="https://github.com/AyodeleID/MeridianFrontier" target="_blank" rel="noopener">Code ↗</a>
+                        </div>
                     </article>
 
-                    <article class="project-card" data-category="ml economics">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">Machine Learning</span>
-                                <span class="ptag">Agriculture</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Agriculture</span></div>
                             <span class="project-date">Apr 2026</span>
                         </div>
-                        <h3>Crop Yield Risk Analysis &amp; Prediction</h3>
-                        <p>Built a climate-aware machine learning pipeline using World Bank data to model and predict cereal yield across countries. Compared six model families including Random Forest, XGBoost, CatBoost, MLP and Ridge regression, with the best model achieving a test R² of 0.85. Includes lag feature engineering, time-based train/validation/test evaluation, feature-type analysis and full reproducible outputs.</p>
+                        <h3>Crop Yield Risk Analysis</h3>
+                        <p>A climate-aware pipeline predicting cereal yield across countries from World Bank data. Six model families compared on a time-based train, validation and test split; the selected Random Forest reaches a test R² of 0.85.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>Random Forest</span><span>XGBoost</span><span>CatBoost</span><span>World Bank API</span><span>Feature Engineering</span>
+                            <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>CatBoost</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/crop-yield-risk-analysis" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="ml economics">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">Machine Learning</span>
-                                <span class="ptag">Migration</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Migration</span></div>
                             <span class="project-date">Oct 2025</span>
                         </div>
-                        <h3>Global Real-Time Migration Pressure Index (RMPI) Web App</h3>
-                        <p>Built a global ML index and interactive web app predicting migration and displacement pressure using climate, conflict and food security data at subnational level, deployed with Python and web technologies.</p>
+                        <h3>Global Real-Time Migration Pressure Index</h3>
+                        <p>A global index and web app predicting migration and displacement pressure at subnational level from climate, conflict and food-security data.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>Machine Learning</span><span>Web App</span><span>Geospatial</span><span>Climate Data</span>
+                            <span>Python</span><span>Geospatial</span><span>Web app</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/rmpi-app" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="ml">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">Machine Learning</span>
-                                <span class="ptag">Sports Analytics</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Machine learning</span><span class="ptag">Sports</span></div>
                             <span class="project-date">Aug 2025</span>
                         </div>
                         <h3>EPL 2025/26 Season Outcome Prediction</h3>
-                        <p>Developed Python-based models to predict English Premier League match and season outcomes using historical performance, xG statistics and team features, comparing classification and regression approaches.</p>
+                        <p>Models predicting English Premier League match and season outcomes from historical performance and xG statistics, comparing classification and regression approaches.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>Classification</span><span>Regression</span><span>Feature Engineering</span><span>xG Stats</span>
+                            <span>Python</span><span>Classification</span><span>Regression</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/epl-forecast-2025-26" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="ml">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">NLP</span>
-                                <span class="ptag">Machine Learning</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">NLP</span></div>
                             <span class="project-date">Jan 2025</span>
                         </div>
-                        <h3>Rumour Detection System with Text Classification</h3>
-                        <p>Designed an NLP pipeline in Python to detect online rumours using text preprocessing, feature engineering and ML classifiers, improving detection accuracy on labelled social media datasets.</p>
+                        <h3>Rumour Detection with Text Classification</h3>
+                        <p>An NLP pipeline classifying tweets as rumours or non-rumours on the Rumor Detection ACL 2022 dataset, using text preprocessing, feature engineering and supervised classifiers.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>NLP</span><span>Text Classification</span><span>sklearn</span><span>Feature Engineering</span>
+                            <span>Python</span><span>NLP</span><span>scikit-learn</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/Rumor-Detection-Project" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="bi ml economics">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">BI &amp; Analytics</span>
-                                <span class="ptag">Non-profit</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Analytics</span><span class="ptag">Non-profit</span></div>
                             <span class="project-date">Jun 2024</span>
                         </div>
-                        <h3>Donor Acquisition &amp; Retention Analytics for TNI Inc.</h3>
-                        <p>Led data science work using Python, R, SQL and Power BI to analyse acquisition funnels, segment donors and build churn-prediction models. Reduced churn by 40% across OXFAM, UNICEF and the Red Cross.</p>
+                        <h3>Donor Acquisition and Retention Analytics</h3>
+                        <p>Donor segmentation, acquisition funnels and churn-prediction models for TNI Inc. clients, which reduced churn by 40% across OXFAM, UNICEF and the Red Cross.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>R</span><span>SQL</span><span>Power BI</span><span>Churn Modelling</span><span>NLP</span>
+                            <span>Python</span><span>R</span><span>SQL</span><span>Power BI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/Donor-Analytics-by-Canada-FSAs-Average-Income-Level-and-Total-Payment-Analysis-" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="bi">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">BI &amp; Analytics</span>
-                                <span class="ptag">Demographics</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Dashboards</span><span class="ptag">Demographics</span></div>
                             <span class="project-date">Apr 2022</span>
                         </div>
                         <h3>US Population and Migration Dashboards</h3>
-                        <p>Built interactive Power BI dashboards exploring US population, internal migration and demographic trends, enabling stakeholders to explore regional patterns and changes over time.</p>
+                        <p>Interactive dashboards on US population, internal and external migration and demographic change by region.</p>
                         <div class="project-stack">
-                            <span>Power BI</span><span>Data Visualisation</span><span>Demographics</span><span>Migration</span>
+                            <span>Power BI</span><span>Data visualisation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/United-States-of-America-Population-and-Migration-Pattern-" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
-                    <article class="project-card" data-category="ml health">
+                    <article class="project-card">
                         <div class="project-card-header">
-                            <div class="project-tags">
-                                <span class="ptag">Time Series</span>
-                                <span class="ptag">Health</span>
-                            </div>
+                            <div class="project-tags"><span class="ptag">Time series</span><span class="ptag">Health</span></div>
                             <span class="project-date">Feb 2021</span>
                         </div>
-                        <h3>Global COVID-19 Spread &amp; Time-Series Modelling</h3>
-                        <p>Analysed global COVID-19 case trends and mobility indicators using Python, building time-series forecasting models to study transmission dynamics and short-term projections.</p>
+                        <h3>Global COVID-19 Spread and Time-Series Modelling</h3>
+                        <p>Analysis of global COVID-19 case trends and mobility indicators, with time-series models for short-term projections.</p>
                         <div class="project-stack">
-                            <span>Python</span><span>Time Series</span><span>Forecasting</span><span>Mobility Data</span>
+                            <span>Python</span><span>Time series</span><span>Forecasting</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AyodeleID/Data-Analytics-of-the-Spread-and-Impact-of-COVID-19-Globally" target="_blank" rel="noopener">Code ↗</a>
                         </div>
                     </article>
 
@@ -193,9 +183,8 @@
                 <span>Ayodele Idowu</span>
             </div>
             <div class="footer-links-group">
-                <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
                 <a href="research.html">Research</a>
+                <a href="projects.html">Projects</a>
                 <a href="news.html">News</a>
                 <a href="cv.html">CV</a>
             </div>
