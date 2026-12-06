@@ -1,5 +1,5 @@
 /* ============================================================
-   AYODELE IDOWU — PERSONAL SITE  |  style.css
+   AYODELE IDOWU, PERSONAL SITE  |  style.css
    Fonts: Playfair Display (headings) + DM Sans (body)
    ============================================================ */
 
@@ -751,7 +751,7 @@ a { color: inherit; text-decoration: none; }
     position: relative;
     line-height: 1.55;
 }
-.exp-list-items li::before { content: '—'; position: absolute; left: 0; color: var(--teal2); }
+.exp-list-items li::before { content: '·'; position: absolute; left: 0; color: var(--teal2); }
 
 /* ═══════════════════════════════════════════════════════════
    PROJECTS PAGE
@@ -1241,4 +1241,112 @@ a { color: inherit; text-decoration: none; }
 
     .news-entry { grid-template-columns: 1fr; gap: 0.4rem; }
     .news-entry-meta { flex-direction: row; align-items: center; gap: 0.5rem; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SITE UPDATE (Dec 2026): research-first layout
+═══════════════════════════════════════════════════════════ */
+
+/* Home: working papers list */
+.paper-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--border);
+}
+.paper-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2rem;
+    align-items: baseline;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--border);
+}
+.paper-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.45;
+}
+.paper-venue {
+    font-size: 0.86rem;
+    color: var(--text3);
+    font-style: italic;
+    margin-top: 0.2rem;
+}
+.paper-status {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--teal);
+    white-space: nowrap;
+}
+
+/* Home: whole project card is a link */
+a.card { display: block; color: inherit; text-decoration: none; }
+.card-more {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--teal2);
+}
+
+/* Projects page */
+.project-card.featured {
+    grid-column: 1 / -1;
+    border-color: rgba(14,165,233,0.4);
+    background: linear-gradient(135deg, rgba(14,165,233,0.05), rgba(34,197,94,0.04));
+}
+.project-card.featured p { flex: none; }
+.ptag.live {
+    background: rgba(34,197,94,0.12);
+    border-color: rgba(34,197,94,0.35);
+    color: #15803d;
+}
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+    margin-top: 0.9rem;
+}
+.project-links a {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--teal);
+}
+.project-links a:hover { color: var(--navy); text-decoration: underline; }
+
+/* Research page */
+.research-fields {
+    margin-top: 1.1rem;
+    font-size: 0.86rem;
+    letter-spacing: 0.03em;
+    color: #94a3b8;
+}
+.pub-body .pub-title + .pub-authors { margin-top: -0.1rem; }
+
+/* CV page */
+.cv-actions {
+    margin-top: 1.75rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+.cv-plain {
+    font-size: 0.88rem;
+    color: var(--text2);
+    line-height: 1.6;
+}
+
+
+/* CV: keep dates on the right of long titles */
+.cv-entry-header { flex-wrap: nowrap; }
+.cv-entry-header > div:first-child { flex: 1 1 auto; min-width: 0; }
+
+@media (max-width: 720px) {
+    .cv-entry-header { flex-direction: column; gap: 0.35rem; }
+    .cv-entry-meta { align-items: flex-start; }
+    .paper-row { grid-template-columns: 1fr; gap: 0.35rem; }
+    .paper-status { order: -1; }
 }
