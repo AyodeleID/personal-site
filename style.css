@@ -83,12 +83,13 @@ em { font-style: italic; }
     font-family: var(--sans);
     font-size: 0.9rem;
     font-weight: 500;
-    color: var(--muted);
+    color: var(--ink);
     text-decoration: none;
     padding: 0.15rem 0;
     border-bottom: 2px solid transparent;
+    transition: color 0.15s ease;
 }
-.site-nav a:hover { color: var(--ink); }
+.site-nav a:hover { color: var(--accent); }
 .site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
 
 /* ── Home intro ───────────────────────────────────────────── */
@@ -118,9 +119,10 @@ em { font-style: italic; }
 .role {
     font-family: var(--serif);
     font-style: italic;
-    font-size: 1.25rem;
-    color: var(--muted);
-    margin: 0.35rem 0 1.6rem;
+    font-size: clamp(1.6rem, 3.2vw, 2rem);
+    line-height: 1.2;
+    color: var(--ink);
+    margin: 0.2rem 0 1.5rem;
 }
 
 .bio { max-width: var(--measure); }
@@ -138,8 +140,9 @@ em { font-style: italic; }
 .side-name {
     font-family: var(--serif);
     font-weight: 600;
-    font-size: 1.15rem;
+    font-size: 1.3rem;
     line-height: 1.25;
+    letter-spacing: -0.005em;
     margin-top: 1rem;
 }
 
@@ -374,7 +377,7 @@ h2 {
     .intro { grid-template-columns: 1fr; gap: 0; padding-top: 2.25rem; }
     .intro .side { order: -1; width: auto; margin-bottom: 1.5rem; }
     .intro .portrait { width: 150px; margin: 0; }
-    .side-name, .side-role { display: none; }
+    .side-name { margin-top: 0.75rem; }
     .contact { justify-content: flex-start; gap: 0.35rem; margin: 0.75rem 0 0 -8px; }
     .block { padding: 2.4rem 0; }
     .row { grid-template-columns: 1fr; gap: 0.15rem; }
