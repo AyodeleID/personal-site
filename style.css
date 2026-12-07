@@ -115,7 +115,7 @@ em { font-style: italic; }
 
 .intro {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 210px;
+    grid-template-columns: minmax(0, 1fr) 240px;
     gap: 3.5rem;
     align-items: start;
     padding-bottom: 3.5rem;
@@ -158,13 +158,9 @@ em { font-style: italic; }
 }
 
 .portrait {
-    width: 210px;
-    height: 252px;
-    object-fit: cover;
-    object-position: 50% 30%;
-    border-radius: 4px;
-    margin-top: 2.2rem;
-    filter: saturate(0.92);
+    width: 240px;
+    height: auto;
+    margin-top: 0.4rem;
 }
 
 /* ── Sections ─────────────────────────────────────────────── */
@@ -359,7 +355,7 @@ h2 {
 @media (max-width: 760px) {
     body { font-size: 1rem; }
     .intro { grid-template-columns: 1fr; gap: 0; }
-    .intro .portrait { order: -1; width: 132px; height: 158px; margin: 0 0 1.5rem; }
+    .intro .portrait { order: -1; width: 150px; margin: 0 0 1.25rem; }
     .flows { margin-top: 1.5rem; }
     .block { padding: 2.4rem 0; }
     .row { grid-template-columns: 1fr; gap: 0.15rem; }
