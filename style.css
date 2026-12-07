@@ -161,6 +161,7 @@ em { font-style: italic; }
     width: 240px;
     height: auto;
     margin-top: 0.4rem;
+    mix-blend-mode: multiply;
 }
 
 /* ── Sections ─────────────────────────────────────────────── */
